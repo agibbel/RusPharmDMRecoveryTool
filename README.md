@@ -1,0 +1,2 @@
+# RusPharmDMRecoveryTool
+Утилита для восстановления содержимого поврежденного Datamatrix
